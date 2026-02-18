@@ -1,1 +1,0 @@
-[N0ctOS Website](https://n0ctaneteam.github.io/N0ctOS) [Wiki Home](https://github.com/n0ctaneteam/N0ctOS/wiki)
